@@ -1,3 +1,9 @@
+<!-- profile-project-panel -->
+<img src="assets/project-overview.png" alt="Gatsby Starter Portfolio: Cara: A local copy of LekoArts&#x27; one-page Gatsby portfolio starter for customization." width="1200">
+
+<details>
+<summary>Original documentation</summary>
+
 <p align="center">
   <a href="https://cara.lekoarts.de">
     <img alt="LekoArts" src="https://img.lekoarts.de/gatsby/gatsby-site-illustration.png" />
@@ -105,3 +111,5 @@ Looking for more guidance? Full documentation for Gatsby lives [on Gatsby's webs
 Thanks for using this project! I'm always interested in seeing what people do with my projects, so don't hesitate to tag me on [Twitter](https://twitter.com/lekoarts_de) and share the project with me.
 
 Please star this project, share it on Social Media or consider supporting me on [Patreon](https://www.patreon.com/lekoarts) or [GitHub Sponsor](https://github.com/sponsors/LekoArts)!
+
+</details>
