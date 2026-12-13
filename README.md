@@ -1,6 +1,6 @@
 # Gatsby Starter Portfolio: Cara
 
-A one-page portfolio starter built on Gatsby and the `@lekoarts/gatsby-theme-cara` theme. This copy is based on [LekoArts' Gatsby Starter Portfolio: Cara](https://github.com/LekoArts/gatsby-starter-portfolio-cara). The original documentation is preserved in [UPSTREAM_README.md](UPSTREAM_README.md), with its 0BSD license and attribution in [LICENSE](LICENSE).
+Gatsby Starter Portfolio: Cara is a one-page portfolio starter by [LekoArts](https://github.com/LekoArts/gatsby-starter-portfolio-cara), built with Gatsby and `@lekoarts/gatsby-theme-cara`. The repository includes the [original documentation](UPSTREAM_README.md) and its [0BSD license](LICENSE).
 
 The checked-in site includes the starter's example `Jane Doe` introduction, a useful starting point for editing the portfolio content.
 
@@ -35,4 +35,4 @@ To change the visible introduction, edit `src/@lekoarts/gatsby-theme-cara/sectio
 
 `gatsby-config.js` reads `.env` through `dotenv`. It uses `GOOGLE_ANALYTICS_ID` if supplied and enables static bundle analysis when `ANALYSE_BUNDLE` is set.
 
-For original usage details, theme links, examples, and upstream support information, see [UPSTREAM_README.md](UPSTREAM_README.md). Credit and license remain with LekoArts.
+For original usage details, theme links, examples, and upstream support information, see [UPSTREAM_README.md](UPSTREAM_README.md). LekoArts is the original author under the 0BSD license.
