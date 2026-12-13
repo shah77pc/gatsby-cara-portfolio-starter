@@ -1,5 +1,5 @@
 <!-- profile-project-panel -->
-<img src="assets/project-overview.png" alt="Gatsby Starter Portfolio: Cara: A local copy of LekoArts&#x27; one-page Gatsby portfolio starter for customization." width="1200">
+<img src="assets/project-overview.png" alt="Gatsby Starter Portfolio: Cara: A one-page Gatsby portfolio starter with animated sections and theme configuration." width="1200">
 
 <details>
 <summary>Original documentation</summary>
